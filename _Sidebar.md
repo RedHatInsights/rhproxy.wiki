@@ -1,5 +1,5 @@
 <ul>
-  <li>Top level page
+  <li>RedHat Proxy (rhproxy)
     <ul>
       <li>Minimum Software and Hardware Requirements</li>
     </ul>
