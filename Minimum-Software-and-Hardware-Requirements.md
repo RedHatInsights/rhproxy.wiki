@@ -7,7 +7,7 @@ The RedHat Proxy runs minimally on:
   * cockpit-podman - for optionally managing the _rhproxy_ service via cockpit
 
 
-The following lists the minimal hardware requirement for running the RedHat Proxy
+The following lists the minimal hardware requirement for running the RedHat Proxy:
 
 * 4 vCPUs
 * 8 GB of RAM
